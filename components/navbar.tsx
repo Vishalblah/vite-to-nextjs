@@ -3,20 +3,21 @@ import { navLinks } from "@/constants"
 import Link from "next/link"
 import { Heart, Menu, X } from "lucide-react";
 import { useState } from "react";
+import { usePathname } from "next/navigation";
 
 
 export default function Navbar(){
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+const pathname = usePathname();
 
-  const isActive = (path: string) => {
-    if (path === "/") {
-      return location.pathname === "/";
-    }
-    return location.pathname.startsWith(path);
+const isActive = (path: string) => {
+  return path === "/"
+    ? pathname === "/"
+    : pathname === path || pathname.startsWith(`${path}/`);
+
   };
 
-    return (
-       <div className="min-h-screen bg-gradient-to-br from-rose-50 via-white to-pink-50">
+    return (<>
       {/* Navigation */}
       <nav className="bg-white/80 backdrop-blur-md shadow-sm sticky top-0 z-50">
         <div className="max-w-6xl mx-auto px-6 py-4">
@@ -74,6 +75,6 @@ export default function Navbar(){
           )}
         </div>
       </nav>
- </div>
+</>
     )
 }

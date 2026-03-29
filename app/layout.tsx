@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./global.css";
+import Navbar from "@/components/navbar"
 
 export const metadata: Metadata = {
   title: "Create Next App",
@@ -16,7 +17,8 @@ export default function RootLayout({
       lang="en"
     >
         
-      <body className="min-h-full flex flex-col">
+      <body>
+        <Navbar />
         {children}
         </body>
     </html>

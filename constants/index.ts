@@ -1,22 +1,22 @@
 const navLinks = [
   {
-    id: "Home",
+    id: "/",
     title: "Home",
   },
   {
-    id: "Details",
+    id: "/details",
     title: "Details",
   },
   {
-    id: "Schedule",
+    id: "/schedule",
     title: "Schedule",
   },
   {
-    id: "Gallery",
+    id: "/gallery",
     title: "Gallery",
   },
   {
-    id: "RSVP",
+    id: "/rsvp",
     title: "RSVP",
   },
 ];
